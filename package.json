@@ -21,10 +21,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/knowledge-decay-monitor.git"
+    "url": "https://github.com/sdevkota/knowledge-decay-monitor.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/knowledge-decay-monitor/issues"
+    "url": "https://github.com/sdevkota/knowledge-decay-monitor/issues"
   },
-  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/knowledge-decay-monitor/"
+  "homepage": "https://sdevkota.github.io/knowledge-decay-monitor/"
 }
